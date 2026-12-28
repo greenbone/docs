@@ -3,9 +3,11 @@ name = "greenbone-community-docs"
 version = "1.0.0"
 description = "Documentation for the Greenbone Community Edition"
 authors = [{ name = "Greenbone Networks", email = "info@greenbone.net" }]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
-    "sphinx>=7.0.1",
+    "sphinx>=9.2.0,<10",
+    "docutils>=0.23.1,<0.24",
+    "docutils>=0.23.1,<0.24",
     "myst-parser>=5.1.0",
     "sphinx-copybutton>=0.5.2",
     "sphinx-tabs>=3.5.0",
